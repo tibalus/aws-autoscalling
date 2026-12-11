@@ -5,7 +5,12 @@ metadata:
   annotations:
     github.com/project-slug: tibalus/aws-autoscalling
   links:
-    lb-url: http://pesto-resto-alb-public-1450591834.us-east-1.elb.amazonaws.com/
+    - url: http://pesto-resto-alb-public-1450591834.us-east-1.elb.amazonaws.com/
+      title: Site (ALB)
+      icon: web
+    - url: http://pesto-resto-alb-public-1450591834.us-east-1.elb.amazonaws.com:8080/
+      title: Netdata
+      icon: dashboard
 spec:
   type: website
   lifecycle: unknown
